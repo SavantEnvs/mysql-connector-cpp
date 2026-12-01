@@ -1,0 +1,10 @@
+# fuzz-dbdoc: JSON documents via mysqlx::DbDoc
+project: savantenvs/mysql-connector-cpp
+target: fuzz-dbdoc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-dbdoc/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_dbdoc
+    libfuzzer: true
+    timeout: 10

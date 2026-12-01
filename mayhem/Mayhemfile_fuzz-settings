@@ -1,0 +1,10 @@
+# fuzz-settings: connection URIs and pooling-options JSON
+project: savantenvs/mysql-connector-cpp
+target: fuzz-settings
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-settings/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_settings
+    libfuzzer: true
+    timeout: 10

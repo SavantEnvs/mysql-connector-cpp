@@ -1,0 +1,1 @@
+name, age * 2 as dbl, JSON_LENGTH($.arr) as n

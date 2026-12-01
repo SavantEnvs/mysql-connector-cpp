@@ -1,0 +1,5 @@
+# local build outputs of mayhem/build.sh (rebuilt in the image); .git stays in the context
+mayhem/build-fuzz
+mayhem/build-test
+mayhem/out
+ctrf-report.json

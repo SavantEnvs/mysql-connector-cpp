@@ -1,0 +1,10 @@
+# fuzz-session: raw server byte stream from the first handshake byte (frames, compression, auth)
+project: savantenvs/mysql-connector-cpp
+target: fuzz-session
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-session/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_session
+    libfuzzer: true
+    timeout: 10

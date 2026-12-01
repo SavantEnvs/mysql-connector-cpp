@@ -1,0 +1,10 @@
+# fuzz-result: server replies to a statement after a canned handshake (result sets, compressed frames)
+project: savantenvs/mysql-connector-cpp
+target: fuzz-result
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-result/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_result
+    libfuzzer: true
+    timeout: 10

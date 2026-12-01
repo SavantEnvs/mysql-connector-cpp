@@ -1,0 +1,10 @@
+# fuzz-crud-expr: CRUD expression strings (find/modify/remove/select/update clauses)
+project: savantenvs/mysql-connector-cpp
+target: fuzz-crud-expr
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-crud-expr/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_crud_expr
+    libfuzzer: true
+    timeout: 10

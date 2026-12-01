@@ -1,0 +1,10 @@
+# fuzz-xapi: XAPI (C) result reading from the fake server
+project: savantenvs/mysql-connector-cpp
+target: fuzz-xapi
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-xapi/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_xapi
+    libfuzzer: true
+    timeout: 10
